@@ -6,6 +6,8 @@ use Illuminate\Http\Request;
 use App\Models\PatientData;
 use App\Models\Hospital;
 use Illuminate\Support\Facades\Auth;
+use App\Mail\PatientDataSavedMail;
+use Illuminate\Support\Facades\Mail;
 
 class PatientDataController extends Controller
 {
@@ -50,6 +52,9 @@ class PatientDataController extends Controller
 
         // Load hospital relationship for the response
         $patientData->load('hospital');
+
+        // Send email to the patient
+        Mail::to($patientData->email)->send(new PatientDataSavedMail($patientData));
 
         return response()->json([
             'message' => 'Patient data saved successfully.',

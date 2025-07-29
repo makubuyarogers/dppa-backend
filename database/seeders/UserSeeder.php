@@ -25,7 +25,7 @@ class UserSeeder extends Seeder
             ],
             [
                 'name' => 'Rogers Makubuya',
-                'email' => 'rogers.makubuya@gmail.com',
+                'email' => 'makubuyarogers@gmail.com',
                 'role_name' => 'nurse',
             ],
         ];
