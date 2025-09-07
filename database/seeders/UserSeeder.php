@@ -15,7 +15,7 @@ class UserSeeder extends Seeder
         $users = [
             [
                 'name' => 'Mosh Gyagenda',
-                'email' => 'moshdev@gmail.com',
+                'email' => 'moshingyagenda7@gmail.com',
                 'role_name' => 'admin',
             ],
             [
